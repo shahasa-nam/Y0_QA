@@ -61,21 +61,6 @@ export class manualnode {
     return this.page.getByText('Bitly oauth2 (1)');
   }
   
-  // get getlink(){
-  //    return this.page.getByRole('button', { name: 'Link', exact: true });
-  // }
-  
-  // get selectlink(){
-  //    return this.page.getByText('Link').nth(4);
-  // }
-
-  // get selectlink(){
-  //    return this.page.getByRole('button', { name: 'Create a link' });
-  // }
-  
-  // get operation(){
-  //   return this.page.getByText('Create a link').nth(3);
-  // }
 
   get gettext(){
     return this.page.getByRole('textbox');
